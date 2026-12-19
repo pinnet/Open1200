@@ -7,7 +7,7 @@
 - A USB synth that is class compliant, which means it works without its own driver
 - A USB cable from THEA1200 to the board's USB-C socket
 
-**Never connect both ends of the board to something that supplies power**, such as a PC and THEA1200 together. Both ends share the same 5 V line.
+**Never connect both ends of the board to something that supplies power**, such as a PC and THEA1200 together. Both ends share the same 5 V line. The one exception we've tested is in [Going wireless](#going-wireless).
 
 ## 1. Load the board
 
@@ -48,6 +48,18 @@ You should hear a scale on MIDI channel 1. Play the synth and its messages appea
 5. Open `Shared:Songs/fm1-test.mid` and play it.
 
 No sound? In **Instr > Set Properties**, check **MIDICh** is 1 and **Vol** is 64.
+
+## Going wireless
+
+A CME WIDI Uhost works in place of the synth, which sends the MIDI over Bluetooth. THEA1200 has played Ableton Live on a laptop this way.
+
+1. With everything off, connect the board: socket end to THEA1200, plug end to the Uhost.
+2. Power THEA1200 and the Uhost **from the same USB battery bank**. The Uhost needs its own power to work here.
+3. Connect the laptop to the Uhost over Bluetooth, and choose it as a MIDI input in your music software.
+
+**Use one battery bank for both.** The board joins the 5 V line at both ends and has no protection of its own, so two separate power supplies could damage your equipment.
+
+Tested from THEA1200 to the laptop. The other direction hasn't been tried yet.
 
 ## The light
 
