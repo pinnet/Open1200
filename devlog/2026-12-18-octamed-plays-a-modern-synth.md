@@ -47,6 +47,8 @@ That's the question that matters for playing live. The video has a metronome run
 
 It's one short test with one simple part, but it's a very good start.
 
+**Update, 19 December:** with more use, OctaMED has turned out to be patchy on THEA1200. It can stutter or drop notes, and its menus don't always appear over its windows. We're looking into why.
+
 ## Tips if you have a THEA1200
 
 Want to try it? [The setup guide](../docs/midi-setup.md) has every step.

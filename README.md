@@ -1,5 +1,7 @@
 # Open1200
 
+> **Before you start:** this comes from our own testing, on our own equipment. Yours may behave differently, so take care, back up your stick, and go ahead at your own risk.
+
 Making the most of [THEA1200](https://retrogames.biz/support/thea1200/), Retro Games' full-size Amiga 1200.
 
 Everything here works **from a USB stick, on the standard firmware**. Your machine stays exactly as it came.
@@ -11,6 +13,8 @@ Everything here works **from a USB stick, on the standard firmware**. Your machi
 ## First feature: MIDI
 
 THEA1200 can play and record MIDI, in both directions, through a small USB board. Amiga software sees it as a MIDI interface on the serial port, just like the ones from the 90s.
+
+**Known limit:** MIDI itself works, but OctaMED is still patchy on THEA1200. It can stutter or drop notes, and its menus don't always appear over its windows. We're looking into it.
 
 **[Set it up](docs/midi-setup.md)**
 

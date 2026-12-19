@@ -1,5 +1,7 @@
 # MIDI on THEA1200
 
+> **Before you start:** this comes from our own testing, on our own equipment. Yours may behave differently, so take care, back up your stick, and go ahead at your own risk.
+
 ## You need
 
 - A THEA1200 and the USB stick you use for Workbench
