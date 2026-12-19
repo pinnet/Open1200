@@ -11,6 +11,10 @@
 
 ## 1. Load the board
 
+![The Waveshare RP2350-USB-CM: USB-C plug on the left, USB-C socket on the right, with the BOOT button above the RST button beside the socket](media/bridge-board.jpg)
+
+*The plug end is on the left and the socket end on the right. BOOT is the upper of the two buttons beside the socket.*
+
 1. Unplug everything from the board.
 2. Hold **BOOT** and connect the board's **socket** end to a computer. It appears as a drive.
 3. Copy [`bridge/Firmware/midibridge-cm.uf2`](../bridge/Firmware/midibridge-cm.uf2) onto it. The board restarts by itself.
@@ -56,6 +60,10 @@ A [CME WIDI Uhost](https://www.cme-pro.com/widi-uhost/) in place of the synth se
 1. With everything off, connect the board: socket end to THEA1200, plug end to the Uhost.
 2. Power THEA1200 and the Uhost **from the same USB battery bank**. The Uhost needs its own power here, through its power port.
 3. Pair your computer with the Uhost, and choose it as a MIDI input in your music software. CME's page covers pairing.
+
+![The board plugged into the Uhost's USB Host/Device port, with one cable in the board's socket and another in the Uhost's USB Power port](media/bridge-board-widi-uhost.jpg)
+
+*The board plugs into the Uhost's **USB Host/Device** port. The cable in the board's socket goes to THEA1200, and the one in **USB Power** goes to the battery bank.*
 
 **Use one battery bank for both.** The board joins the 5 V line at both ends and has no protection of its own, so two separate power supplies could damage your equipment. Two supplies can also have different ideas of 0 V, even when both say 5 V. Wikipedia explains why under [Floating ground](https://en.wikipedia.org/wiki/Floating_ground).
 
