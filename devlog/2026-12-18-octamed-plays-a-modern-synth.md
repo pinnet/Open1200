@@ -2,7 +2,7 @@
 
 *18 December 2026*
 
-[![Video: OctaMED on THEA1200 playing an M-VAVE FM-1](media/octamed-fm1.jpg)](media/octamed-fm1.mp4)
+[![Video: OctaMED on THEA1200 playing an M-VAVE FM-1](media/octamed-fm1.jpg)](https://youtube.com/shorts/rqtjeBRqzbU)
 
 *Watch the synth's keys light up. Nobody is touching them: that's OctaMED.*
 

@@ -4,9 +4,9 @@ Making the most of [THEA1200](https://retrogames.biz/support/thea1200/), Retro G
 
 Everything here works **from a USB stick, on the standard firmware**. Your machine stays exactly as it came.
 
-[![Video: OctaMED on THEA1200 playing an M-VAVE FM-1](devlog/media/octamed-fm1.jpg)](devlog/media/octamed-fm1.mp4)
+[![Video: OctaMED on THEA1200 playing an M-VAVE FM-1](devlog/media/octamed-fm1.jpg)](https://youtube.com/shorts/rqtjeBRqzbU)
 
-*OctaMED on THEA1200 playing a modern USB synth. [Read how it happened](devlog/2026-12-18-octamed-plays-a-modern-synth.md).*
+*The eureka moment: OctaMED on THEA1200 playing a modern USB synth. [Watch it](https://youtube.com/shorts/rqtjeBRqzbU), or [read how it happened](devlog/2026-12-18-octamed-plays-a-modern-synth.md).*
 
 ## First feature: MIDI
 
