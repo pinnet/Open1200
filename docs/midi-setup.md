@@ -1,0 +1,65 @@
+# MIDI on THEA1200
+
+## You need
+
+- A THEA1200 and the USB stick you use for Workbench
+- A **Waveshare RP2350-USB-CM** (USB-C socket on one end, USB-C plug on the other)
+- A USB synth that is class compliant, which means it works without its own driver
+- A USB cable from THEA1200 to the board's USB-C socket
+
+**Never connect both ends of the board to something that supplies power**, such as a PC and THEA1200 together. Both ends share the same 5 V line.
+
+## 1. Load the board
+
+1. Unplug everything from the board.
+2. Hold **BOOT** and connect the board's **socket** end to a computer. It appears as a drive.
+3. Copy [`bridge/Firmware/midibridge-cm.uf2`](../bridge/Firmware/midibridge-cm.uf2) onto it. The board restarts by itself.
+
+On Windows you can check it now: plug the synth into the other end and run `bridge/Play MIDI Bridge.cmd`. It plays a scale, then shows what the synth sends back.
+
+## 2. Prepare the stick
+
+Make a backup of the stick first.
+
+1. Start THEA1200's Workbench once with the stick in. That puts `thea1200_system.vhd` and `thea1200_work.vhd` on it.
+2. On a computer, copy the contents of [`stick`](../stick) onto the stick, so you have `Programs` and `MIDI` folders.
+3. **Copy** `thea1200_system.vhd` to `MIDI/system.vhd`, and `thea1200_work.vhd` to `MIDI/work.vhd`. Your originals stay as they are.
+
+This makes a new entry called **MIDI Workbench**, separate from THEA1200's own Workbench.
+
+## 3. Connect and play
+
+1. With THEA1200 **off**, connect the board: socket end to THEA1200, plug end to the synth.
+2. Turn it on. The board's light goes green, then purple when it finds the synth.
+3. Start **MIDI Workbench**, open a Shell and type:
+
+```
+Shared:miditest 1
+```
+
+You should hear a scale on MIDI channel 1. Play the synth and its messages appear. Ctrl+C stops it.
+
+## 4. OctaMED
+
+1. Download [OctaMED SoundStudio 1.03c](https://aminet.net/package/mus/edit/OctamedSS1.03c) from Aminet.
+2. Unpack it, and put its `Soundstudio` folder in `MIDI/Shared` on the stick.
+3. In MIDI Workbench, open a Shell and type `Execute Shared:octamed`.
+4. Switch on **MIDI Active** in the MIDI menu.
+5. Open `Shared:Songs/fm1-test.mid` and play it.
+
+No sound? In **Instr > Set Properties**, check **MIDICh** is 1 and **Vol** is 64.
+
+## The light
+
+| Colour | Meaning |
+|---|---|
+| Blue | Waiting for THEA1200 |
+| Green | Connected to THEA1200 |
+| Purple | Connected, and the synth is found |
+| White flash | MIDI passing through |
+
+## If it stays silent
+
+- **Leave the port setting in the config file.** The emulator only opens the port as it starts, so choosing it in the F10 menu has no effect.
+- **Connect the board before starting MIDI Workbench.** If you unplug it, restart.
+- **Change settings in the file rather than THEA1200's menu**, which can replace this entry's config with a standard one.

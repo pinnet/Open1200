@@ -1,0 +1,10 @@
+# Shared start of every project. Include it before project().
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_CXX_STANDARD 17)
+set(PICO_BOARD waveshare_rp2350_usb_cm CACHE STRING "Board")
+list(APPEND PICO_BOARD_HEADER_DIRS ${CMAKE_CURRENT_LIST_DIR}/../boards)
+include(${CMAKE_CURRENT_LIST_DIR}/pico_sdk_import.cmake)
+if (DEFINED ENV{PICO_PIO_USB_PATH} AND NOT PICO_PIO_USB_PATH)
+  set(PICO_PIO_USB_PATH $ENV{PICO_PIO_USB_PATH})
+endif ()
+set(STATUS_LED_DIR ${CMAKE_CURRENT_LIST_DIR}/../lib/status_led)

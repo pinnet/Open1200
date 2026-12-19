@@ -1,0 +1,20 @@
+# Belongs to other people, so it never goes in this repo
+*.rom
+*.key
+*.vhd
+*.hdf
+*.lha
+Kickstarts/
+Soundstudio/
+
+# Built or made by tools
+**/projects/*/build/
+amiga/Shared/
+bridge/Firmware/*
+!bridge/Firmware/midibridge-cm.uf2
+*.kicad_prl
+*-backups/
+.mcp-backups/
+.history/
+~*.lck
+fp-info-cache

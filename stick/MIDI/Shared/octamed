@@ -1,0 +1,11 @@
+; Starts OctaMED SoundStudio. In a Shell: Execute Shared:octamed
+; ARexx first, so OctaMED finds its port
+If EXISTS SYS:System/RexxMast
+  Run >NIL: SYS:System/RexxMast >NIL:
+  Wait 1
+EndIf
+Assign LIBS: Shared:Soundstudio/libs ADD
+Assign FONTS: Shared:Soundstudio/Fonts ADD
+Stack 32768
+CD Shared:Soundstudio
+Run >NIL: OctaMED

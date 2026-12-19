@@ -1,0 +1,5 @@
+add_library(status_led INTERFACE)
+target_sources(status_led INTERFACE ${CMAKE_CURRENT_LIST_DIR}/status_led.c)
+target_include_directories(status_led INTERFACE ${CMAKE_CURRENT_LIST_DIR})
+target_link_libraries(status_led INTERFACE pico_stdlib hardware_pio hardware_clocks)
+pico_generate_pio_header(status_led ${CMAKE_CURRENT_LIST_DIR}/ws2812.pio)

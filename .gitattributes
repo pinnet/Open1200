@@ -1,0 +1,12 @@
+* text=auto
+*.sh text eol=lf
+Dockerfile text eol=lf
+Makefile text eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.cfg text eol=lf
+stick/MIDI/Shared/octamed text eol=lf
+stick/MIDI/Shared/miditest binary
+*.adf binary
+*.uf2 binary
+*.mid binary

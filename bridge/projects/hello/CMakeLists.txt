@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.13)
+include(../../cmake/common.cmake)
+project(hello C CXX ASM)
+pico_sdk_init()
+include(${STATUS_LED_DIR}/status_led.cmake)
+
+add_executable(hello hello.c)
+target_compile_options(hello PRIVATE -Wall -Wextra)
+target_link_libraries(hello pico_stdlib status_led)
+pico_enable_stdio_usb(hello 1)
+pico_enable_stdio_uart(hello 0)
+pico_add_extra_outputs(hello)
