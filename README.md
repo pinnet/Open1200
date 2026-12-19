@@ -26,7 +26,7 @@ THEA1200 can play and record MIDI, in both directions, through a small USB board
 
 ## Tested with
 
-THEA1200 firmware 1.0.0, a Waveshare RP2350-USB-CM, an M-VAVE FM-1 and OctaMED SoundStudio 1.03c. A CME WIDI Uhost also works, sending MIDI [over Bluetooth](docs/midi-setup.md#going-wireless) to Ableton Live. If you try something else, please open an issue and say how it went.
+THEA1200 firmware 1.0.0, a Waveshare RP2350-USB-CM, an M-VAVE FM-1 and OctaMED SoundStudio 1.03c. A [CME WIDI Uhost](https://www.cme-pro.com/widi-uhost/) also works, sending MIDI [over Bluetooth](docs/midi-setup.md#going-wireless) to Ableton Live. If you try something else, please open an issue and say how it went.
 
 ## Where it's going
 

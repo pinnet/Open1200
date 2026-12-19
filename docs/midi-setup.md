@@ -51,15 +51,17 @@ No sound? In **Instr > Set Properties**, check **MIDICh** is 1 and **Vol** is 64
 
 ## Going wireless
 
-A CME WIDI Uhost works in place of the synth, which sends the MIDI over Bluetooth. THEA1200 has played Ableton Live on a laptop this way.
+A [CME WIDI Uhost](https://www.cme-pro.com/widi-uhost/) in place of the synth sends the MIDI over Bluetooth. THEA1200 has played Ableton Live this way.
 
 1. With everything off, connect the board: socket end to THEA1200, plug end to the Uhost.
-2. Power THEA1200 and the Uhost **from the same USB battery bank**. The Uhost needs its own power to work here.
-3. Connect the laptop to the Uhost over Bluetooth, and choose it as a MIDI input in your music software.
+2. Power THEA1200 and the Uhost **from the same USB battery bank**. The Uhost needs its own power here, through its power port.
+3. Pair your computer with the Uhost, and choose it as a MIDI input in your music software. CME's page covers pairing.
 
-**Use one battery bank for both.** The board joins the 5 V line at both ends and has no protection of its own, so two separate power supplies could damage your equipment.
+**Use one battery bank for both.** The board joins the 5 V line at both ends and has no protection of its own, so two separate power supplies could damage your equipment. Two supplies can also have different ideas of 0 V, even when both say 5 V. Wikipedia explains why under [Floating ground](https://en.wikipedia.org/wiki/Floating_ground).
 
-Tested from THEA1200 to the laptop. The other direction hasn't been tried yet.
+**Don't charge the battery bank while you're using it.** Its charger would bring a mains power supply back into the setup.
+
+Tested from THEA1200 to the computer. The other direction hasn't been tried yet.
 
 ## The light
 
