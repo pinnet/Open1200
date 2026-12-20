@@ -14,7 +14,7 @@ Everything here works **from a USB stick, on the standard firmware**. Your machi
 
 THEA1200 can play and record MIDI, in both directions, through a small USB board. Amiga software sees it as a MIDI interface on the serial port, just like the ones from the 90s.
 
-**Use firmware 1.0.5.** On 1.0.0, OctaMED could stutter and drop notes. On 1.0.5, our first tests played with no dropouts. The screen can still be a little slow to redraw. Retro Games says the upgrade can't be reversed.
+**Use firmware 1.0.5.** On 1.0.0, OctaMED could stutter and drop notes. On 1.0.5, our first tests played with no dropouts. Give OctaMED [its own PAL High Res screen](docs/midi-setup.md#4-octamed) for the best results. Retro Games says the upgrade can't be reversed.
 
 **[Set it up](docs/midi-setup.md)**
 

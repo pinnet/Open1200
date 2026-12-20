@@ -51,6 +51,8 @@ It's one short test with one simple part, but it's a very good start.
 
 **Update, 20 December:** firmware 1.0.5 looks like the answer. With a fresh USB stick and the same setup, our first tests played with no dropouts or short notes. The screen is still a little slow to redraw, but much better than it was.
 
+The finishing touch was giving OctaMED its own PAL High Res screen. On a laced one, songs skipped ahead, but played properly whenever a menu was open. That was the clue: OctaMED can't redraw the pattern while a menu is up, so the redrawing was holding up the music. On the size of screen it was made for, it feels like the old days.
+
 ## Tips if you have a THEA1200
 
 Want to try it? [The setup guide](../docs/midi-setup.md) has every step.

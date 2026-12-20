@@ -55,6 +55,8 @@ You should hear a scale on MIDI channel 1. Play the synth and its messages appea
 
 Always start OctaMED this way, rather than from its own icon. The launcher starts ARexx first, and tells OctaMED where to find its second floppy, `OctaMED_Soundstudio2`.
 
+**Give OctaMED its own screen.** In its **Settings > Screen** menu, switch off **Like WB** and choose **PAL: High Res** as the screen mode. **Then save the settings from the Settings menu**, or OctaMED will go back to its old screen the next time you start it. Everything fits, as it was designed for that size, and the music keeps time. On a laced screen, redrawing the pattern can make a song skip ahead. Workbench can stay in its usual mode.
+
 No sound? In **Instr > Set Properties**, check **MIDICh** is 1 and **Vol** is 64.
 
 ## Going wireless
