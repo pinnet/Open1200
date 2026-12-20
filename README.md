@@ -14,7 +14,7 @@ Everything here works **from a USB stick, on the standard firmware**. Your machi
 
 THEA1200 can play and record MIDI, in both directions, through a small USB board. Amiga software sees it as a MIDI interface on the serial port, just like the ones from the 90s.
 
-**Known limit:** MIDI itself works, but OctaMED is still patchy on THEA1200. It can stutter or drop notes, and its menus don't always appear over its windows. We're looking into it.
+**Use firmware 1.0.5.** On 1.0.0, OctaMED could stutter and drop notes. On 1.0.5, our first tests played with no dropouts. The screen can still be a little slow to redraw. Retro Games says the upgrade can't be reversed.
 
 **[Set it up](docs/midi-setup.md)**
 
@@ -30,7 +30,7 @@ THEA1200 can play and record MIDI, in both directions, through a small USB board
 
 ## Tested with
 
-THEA1200 firmware 1.0.0, a Waveshare RP2350-USB-CM, an M-VAVE FM-1 and OctaMED SoundStudio 1.03c. A [CME WIDI Uhost](https://www.cme-pro.com/widi-uhost/) also works, sending MIDI [over Bluetooth](docs/midi-setup.md#going-wireless) to Ableton Live. If you try something else, please open an issue and say how it went.
+THEA1200 firmware 1.0.5 and 1.0.0, a Waveshare RP2350-USB-CM, an M-VAVE FM-1 and OctaMED SoundStudio 1.03c. A [CME WIDI Uhost](https://www.cme-pro.com/widi-uhost/) also works, sending MIDI [over Bluetooth](docs/midi-setup.md#going-wireless) to Ableton Live. If you try something else, please open an issue and say how it went.
 
 ## Where it's going
 

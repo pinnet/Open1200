@@ -4,7 +4,7 @@
 
 ## You need
 
-- A THEA1200 and the USB stick you use for Workbench
+- A THEA1200, ideally on firmware 1.0.5, and the USB stick you use for Workbench
 - A **Waveshare RP2350-USB-CM** (USB-C socket on one end, USB-C plug on the other)
 - A USB synth that is class compliant, which means it works without its own driver
 - A USB cable from THEA1200 to the board's USB-C socket
@@ -52,6 +52,8 @@ You should hear a scale on MIDI channel 1. Play the synth and its messages appea
 3. In MIDI Workbench, open a Shell and type `Execute Shared:octamed`.
 4. Switch on **MIDI Active** in the MIDI menu.
 5. Open `Shared:Songs/fm1-test.mid` and play it.
+
+Always start OctaMED this way, rather than from its own icon. The launcher starts ARexx first, and tells OctaMED where to find its second floppy, `OctaMED_Soundstudio2`.
 
 No sound? In **Instr > Set Properties**, check **MIDICh** is 1 and **Vol** is 64.
 

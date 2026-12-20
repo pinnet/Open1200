@@ -4,6 +4,8 @@ If EXISTS SYS:System/RexxMast
   Run >NIL: SYS:System/RexxMast >NIL:
   Wait 1
 EndIf
+; OctaMED's settings look for its second floppy, so point that name here
+Assign OctaMED_Soundstudio2: Shared:Soundstudio
 Assign LIBS: Shared:Soundstudio/libs ADD
 Assign FONTS: Shared:Soundstudio/Fonts ADD
 Stack 32768

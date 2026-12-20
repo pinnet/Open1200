@@ -49,6 +49,8 @@ It's one short test with one simple part, but it's a very good start.
 
 **Update, 19 December:** with more use, OctaMED has turned out to be patchy on THEA1200. It can stutter or drop notes, and its menus don't always appear over its windows. We're looking into why.
 
+**Update, 20 December:** firmware 1.0.5 looks like the answer. With a fresh USB stick and the same setup, our first tests played with no dropouts or short notes. The screen is still a little slow to redraw, but much better than it was.
+
 ## Tips if you have a THEA1200
 
 Want to try it? [The setup guide](../docs/midi-setup.md) has every step.
