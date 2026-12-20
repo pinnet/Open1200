@@ -53,6 +53,10 @@ It's one short test with one simple part, but it's a very good start.
 
 The finishing touch was giving OctaMED its own PAL High Res screen. On a laced one, songs skipped ahead, but played properly whenever a menu was open. That was the clue: OctaMED can't redraw the pattern while a menu is up, so the redrawing was holding up the music. On the size of screen it was made for, it feels like the old days.
 
+[![Video: OctaMED on its own PAL High Res screen, playing two FM-1s from THEA1200](media/octamed-pal-two-synths.jpg)](media/octamed-pal-two-synths.mp4)
+
+*OctaMED on its PAL High Res screen, playing two FM-1s at once. The small black box is the WIDI Uhost, plugged into the bridge board.*
+
 ## Tips if you have a THEA1200
 
 Want to try it? [The setup guide](../docs/midi-setup.md) has every step.
